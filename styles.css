@@ -82,6 +82,33 @@ footer {
     font-weight: bold;
     text-decoration: none;
 }
+/* CARDS */
+.blk-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.blk-card {
+    flex: 1 1 240px;
+    background-color: #FFF1B8;
+    border: 2px solid #292929;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.blk-card h3 {
+    margin: 14px 0 6px 0;
+    color: #292929;
+}
+
+.blk-card p {
+    margin: 0 16px 18px 16px;
+}
 
 .blk-button:hover {
     background-color: #F8DDE7;
