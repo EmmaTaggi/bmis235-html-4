@@ -1,15 +1,12 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
 
-**Name:**   Emma Taggi
-**GU username:** etaggipadro@zagmail.gonzaga.edu
+# HTML-4: My running world
+**By:** Emma Taggi, etaggipadro@zagmail.gonzaga.edu
+**Live site:** https://emmataggi.github.io/bmis235-html-4/
 
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
+## My path
+Path 1 · By hand, and why I picked it.
 
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** The four pages (Home, Training, Nutrition, and Competitions), the navigation menu, the CSS styles, and the Banner, Cards, and Table blocks. I customized the blocks with my own content, pictures, and colors.
+**AI made:** nothing
+**I checked it by:** Opening my live website, visiting all four pages, clicking the navigation links, and checking that the pictures and styles load correctly.
