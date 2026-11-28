@@ -115,4 +115,26 @@ footer {
 .blk-card p {
     margin: 0 16px 18px 16px;
 }
+/* TABLE */
+.blk-table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    width: 100%;
+    max-width: 600px;
+}
+
+.blk-table th {
+    background-color: #292929;
+    color: #FFF1B8;
+    text-align: left;
+}
+
+.blk-table th, .blk-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #F8DDE7;
+}
+
+.blk-table tr:nth-child(even) td {
+    background-color: #F8DDE7;
+}
 
